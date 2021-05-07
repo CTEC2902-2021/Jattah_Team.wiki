@@ -5,3 +5,4 @@ My role for this team will be a developer which means that i will do the coding 
 
 I will be taking the responsibility of creating the player details which would be accessed by navigating to the team details section. This part of the project would also have a fully functional thread where users can comment on the player and other users can relpy to them. This thread will have moderation tools for the admin such as removing comments and blocking users who are being disruptive and offensive. I will also be responsible for adding a feature that allows the admin to see how many times users have clicked on ads that are scattered around the website. The homepage will consist of a video player that will be playable by the user that will show match highlights.
 
+### **What I have done**
